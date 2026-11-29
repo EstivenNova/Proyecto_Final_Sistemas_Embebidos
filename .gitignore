@@ -1,0 +1,35 @@
+# Archivos generados por STM32CubeIDE
+**/Debug/
+**/Release/
+**/build/
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.map
+*.hex
+*.bin
+*.list
+
+# Metadatos del workspace (no del proyecto)
+.metadata/
+*.launch
+
+# Python (pruebas opcionales)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Archivos del sistema y temporales
+Thumbs.db
+desktop.ini
+.DS_Store
+*.tmp
+*.bak
+*~
+
+# Conservar Core, Drivers, Middlewares, USB_DEVICE, .ioc,
+# .project, .cproject, .settings, .ld y las evidencias CSV/PNG/TXT.

@@ -1,0 +1,7 @@
+# STM32 Control Studio Web (HTML, CSS y JavaScript)
+# No requiere paquetes de Python para su ejecución.
+# Requisito: navegador de escritorio con soporte Web Serial (Chrome o Edge).
+# Python es opcional si se desea servir el HTML desde localhost.
+# El servidor http.server pertenece a la biblioteca estándar de Python.
+# Para ejecutar las pruebas Python por separado, si se incluyen sus scripts:
+# py -m pip install pyserial numpy matplotlib

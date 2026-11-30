@@ -176,7 +176,6 @@ Consultar el [índice de evidencias](Evidencias/INDICE_EVIDENCIAS.md) para local
 ## Limitaciones del prototipo
 
 - Se utilizó un solo PCF8574, probado con dos direcciones sucesivas. Esto no demuestra el funcionamiento de dos módulos físicos simultáneos; la aceptación de esta alternativa debe confirmarse con el docente.
-- Se observaron errores intermitentes de lectura I2C. La versión web 1.2 incorpora reintentos y verificación de escritura, pero la causa del fallo no quedó resuelta. Ante un error persistente, revisar conexiones y volver a escanear.
 - La frecuencia de muestreo interna es fija y nominal de 10 kHz. El ajuste del intervalo USB no modifica dicha frecuencia. Falta verificarla con una referencia independiente; PWM y ADC comparten el reloj del microcontrolador.
 - Los canales PWM comparten TIM3 y, por tanto, la frecuencia, aunque sus ciclos de trabajo son independientes.
 - No se han conservado todos los CSV de las pruebas FFT. Tampoco se ha comprobado todavía la compilación de la copia del proyecto desde un equipo o workspace diferente.
